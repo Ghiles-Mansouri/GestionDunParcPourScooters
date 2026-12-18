@@ -46,7 +46,7 @@ Sous Windows, le plus simple est d'ouvrir le dossier dans un IDE Java (Eclipse, 
 
 Le parc est créé dans `Application.java` : le parc « Parc des fenecs », 5 marques (Yamaha, Honda, BMW Motorrad, Peugeot, Piaggio), 5 modèles et 10 scooters (S001 à S0010).
 
-Un client de démonstration, d'identifiant `C0`, possède les permis A, B et A1. Pour tester une location, répondre « oui » à la question d'identification et saisir `C0`.
+Un client de démonstration, d'identifiant `C0`, possède les permis A, B et A1. Pour tester une location, répondre « oui » à la question d'identification et saisir `C0`. Le premier nouveau client créé pendant l'exécution reçoit l'identifiant `C1`.
 
 ## Structure du dépôt
 
