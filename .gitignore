@@ -1,0 +1,20 @@
+# Java : fichiers compilés
+bin/
+out/
+target/
+*.class
+*.jar
+
+# Éditeurs
+.idea/
+*.iml
+.vscode/
+.vs/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Journaux
+*.log
+hs_err_pid*
